@@ -1,5 +1,7 @@
 package com.AnaClara.ReservasAPI.entities;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -11,6 +13,8 @@ import java.time.LocalTime;
 @AllArgsConstructor
 @Builder
 @Data
+@Entity
+@Table(name = "tb_restaurante_reserva")
 public class RestauranteReserva extends ServicoReserva{
 
     private Integer mesa;

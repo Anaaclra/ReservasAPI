@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @Builder
 @Data
 @Entity
-@Table(name = "tb_evento_reserva")
+//@Table(name = "tb_evento_reserva")
 public class EventoReserva extends ServicoReserva{
 
     @Id

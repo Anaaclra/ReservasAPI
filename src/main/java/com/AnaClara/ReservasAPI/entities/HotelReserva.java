@@ -1,7 +1,6 @@
 package com.AnaClara.ReservasAPI.entities;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -16,6 +15,10 @@ import java.time.LocalDate;
 @Entity
 @Table(name = "tb_hotel_reserva")
 public class HotelReserva extends ServicoReserva{
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
 
     private Integer quarto;
     private LocalDate checkIn;

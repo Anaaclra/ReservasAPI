@@ -1,8 +1,6 @@
 package com.AnaClara.ReservasAPI.entities;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
-import jakarta.persistence.criteria.CriteriaBuilder;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -15,6 +13,10 @@ import lombok.NoArgsConstructor;
 @Entity
 @Table(name = "tb_viagem_reserva")
 public class ViagemReserva extends ServicoReserva{
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
 
     private String origem;
     private String destino;
